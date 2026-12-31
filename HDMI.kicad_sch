@@ -3897,7 +3897,7 @@
 				)
 			)
 		)
-		(property "Value" "100"
+		(property "Value" "33"
 			(at 179.324 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5185,7 +5185,7 @@
 				)
 			)
 		)
-		(property "Value" "100"
+		(property "Value" "33"
 			(at 179.324 83.82 90)
 			(show_name no)
 			(do_not_autoplace no)
